@@ -31,3 +31,5 @@ Get latest version, make changes, check, commit, and push:
   `git commit`
 
   `git push`
+
+More Info: [Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/what-is-version-control)
