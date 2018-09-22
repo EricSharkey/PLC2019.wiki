@@ -32,4 +32,7 @@ Get latest version, make changes, check, commit, and push:
 
   `git push`
 
+
+***
+
 More Info: [Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/what-is-version-control)
