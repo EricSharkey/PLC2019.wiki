@@ -16,6 +16,10 @@ Set up some configuration:
 
   `git config branch.autosetuprebase always`
 
+If you want to use notepad++ instead of vim:
+
+  `git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"`
+
 ## Everyday stuff:
 
 Get latest version, make changes, check, commit, and push:
